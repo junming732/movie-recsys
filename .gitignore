@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Environments
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests
+.pytest_cache/
+
+# MLflow
+mlruns/
+!mlruns/.gitkeep
+
+# Models
+*.pkl
+
+# Data
+/data/
+*.zip
+
+# IDE
+.vscode/
+.idea/
